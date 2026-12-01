@@ -1792,6 +1792,13 @@ Se utilizaron variables de entorno para mantener la configuración sensible fuer
 
 El backend se encuentra desplegado en el plan gratuito de Render. Cuando el servicio permanece inactivo durante un tiempo, puede suspenderse; por ello, la primera petición posterior a ese periodo puede tardar hasta un minuto en responder.
 
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+##### Coordinación y colaboración
+
+Durante el Sprint 4, el equipo trabajó de forma coordinada mediante los repositorios de GitHub del backend y del frontend. Cada integrante aportó cambios sobre la misma rama principal, por lo que antes de subir sus avances fue necesario integrar el trabajo de los demás. Un ejemplo ocurrió al publicar los cambios del frontend: el repositorio ya contenía modificaciones de otros integrantes en 15 archivos (entre ellos la autenticación, la alerta de pánico y el panel del conductor), y se integraron mediante `git pull` sin conflictos antes de volver a subir.
+
+El trabajo se repartió entre las áreas de frontend (Carlos Blancas, Rodrigo Miraval, Joaquín Reyes), backend y base de datos (Carlos Blancas, Edson Llamozas), documentación de servicios (Waldo Portal), despliegue (Carlos Blancas, Joaquín Reyes) y pruebas (Rodrigo Miraval, Waldo Portal). Las decisiones técnicas más importantes, como reemplazar Gmail SMTP por la API HTTP de Brevo o asignar el menor código `EMP-###` disponible, surgieron al encontrar problemas reales durante el despliegue y se documentaron en las secciones anteriores.
 
 
 ### 5.3. Validation Interviews
