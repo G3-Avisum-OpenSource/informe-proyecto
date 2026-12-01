@@ -1844,6 +1844,43 @@ El trabajo se repartió entre las áreas de frontend (Carlos Blancas, Rodrigo Mi
 
 ---
 
+##### Información complementaria del Sprint 4
+
+###### Configuración para ejecutar el proyecto en local
+
+**Requisitos:**
+
+- Java 21.
+- MySQL 8 en ejecución.
+- Node.js y npm.
+
+**Backend:**
+
+```powershell
+# Windows PowerShell, en la carpeta del backend
+$env:DB_PASSWORD="tu_clave_mysql"
+$env:BREVO_API_KEY="tu_clave_brevo"     # opcional
+$env:APP_URL="http://localhost:4200"
+.\mvnw.cmd spring-boot:run
+```
+
+La API queda disponible en `http://localhost:9090/api/v1`. La base de datos `avisum` se crea automáticamente y las tablas se generan mediante `ddl-auto=update`.
+
+**Frontend:**
+
+```bash
+npm install
+npm start
+```
+
+La aplicación queda disponible en `http://localhost:4200`.
+
+### Seguridad
+
+- Las claves de la base de datos y de Brevo se almacenan mediante variables de entorno en Render.
+- Las claves de desarrollo (base de datos y Brevo) se rotarán antes de la entrega final.
+- CORS limita los dominios autorizados para realizar peticiones a la API.
+
 
 ### 5.3. Validation Interviews
 
