@@ -1643,6 +1643,76 @@ Las actividades desarrolladas durante el sprint se organizaron de acuerdo con la
 
 ---
 
+## 5.2.4.4. Development Evidence for Sprint Review
+
+En esta sección se presentan las funcionalidades y los cambios de desarrollo implementados durante el Sprint 4.
+
+### 1. Integración del frontend con el backend real
+
+Se eliminó la dependencia de la API falsa (`json-server`) y se configuró el frontend Angular para consumir los servicios REST del backend Spring Boot.
+
+La configuración se separó según el entorno:
+
+| Archivo | Uso | URL de la API |
+|---|---|---|
+| `src/environments/environment.development.ts` | Desarrollo con `npm start` | `http://localhost:9090/api/v1` |
+| `src/environments/environment.ts` | Producción en Vercel | `https://avisum-api.onrender.com/api/v1` |
+
+En ambos entornos, la propiedad `useFakeApi` quedó configurada en `false`.
+
+### 2. Registro de conductores con correo electrónico
+
+Se incorporó el campo de correo electrónico al formulario de registro de conductores. El backend valida el formato del correo y permite registrar al conductor junto con la información correspondiente.
+
+**Evidencia visual:**
+
+- [INSERTAR CAPTURA DEL FORMULARIO DE REGISTRO DE CONDUCTORES]
+- [INSERTAR CAPTURA DEL CAMPO DE CORREO ELECTRÓNICO]
+
+### 3. Servicio de correo de bienvenida
+
+Se implementó el envío de un correo de bienvenida mediante la API HTTP de Brevo. El proceso se ejecuta de forma asíncrona para que el registro del conductor no tenga que esperar la respuesta del servicio de correo.
+
+El correo contiene:
+
+- Nombre completo del conductor.
+- Código de acceso asignado (`EMP-###`).
+- Placa de la unidad asignada.
+- Enlace a la aplicación.
+
+**Evidencia visual:**
+
+- [INSERTAR CAPTURA DEL CORREO DE BIENVENIDA RECIBIDO]
+
+### 4. Asignación del código de conductor
+
+Se corrigió la generación de códigos de conductor. Inicialmente, el código se construía a partir del identificador autoincremental de la base de datos. Sin embargo, TiDB Cloud reserva identificadores por bloques, por lo que el primer conductor nuevo recibió `EMP-30002` en lugar de `EMP-006`.
+
+Como solución, el servidor consulta los códigos existentes y asigna el menor número disponible.
+
+| Situación | Resultado |
+|---|---|
+| Existen EMP-001 a EMP-005 y se crea un conductor nuevo. | `EMP-006` |
+| Se registra otro conductor. | `EMP-007` |
+| Se elimina EMP-006 y se registra otro conductor. | Se reutiliza `EMP-006`. |
+
+### 5. Organización del backend
+
+El backend mantiene una organización por contextos, siguiendo un estilo DDD. Cada contexto contempla las capas `domain`, `application`, `infrastructure` e `interfaces`.
+
+| Contexto | Responsabilidad |
+|---|---|
+| `identity` | Conductores (empleados) y turnos. |
+| `emergency` | Alertas de pánico. |
+| `fleet` | Unidades de bus y su ubicación. |
+| `shared` | Configuración, excepciones y controladores comunes. |
+
+**Evidencia visual:**
+
+- [INSERTAR CAPTURA DE LA ESTRUCTURA DEL PROYECTO BACKEND]
+- [INSERTAR CAPTURA DE LOS CAMBIOS DE CÓDIGO O COMMITS RELEVANTES]
+
+---
 
 
 
