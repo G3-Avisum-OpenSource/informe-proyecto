@@ -1567,6 +1567,52 @@ Durante el Sprint 3, el equipo trabajó en el repositorio del backend con GitHub
 
 <img src="imgs/av2-evidence-commit.png">
 
+
+# 5.2.4. Sprint 4: Integración frontend-backend, despliegue en la nube y notificación por correo
+
+## 5.2.4.1. Sprint Planning 4
+
+### Información general
+
+| Dato | Detalle |
+|---|---|
+| Proyecto | Avisum: sistema de seguridad para conductores de transporte público |
+| Curso | Open Source |
+| Equipo | Carlos Blancas, Rodrigo Miraval, Edson Llamozas, Joaquín Reyes y Waldo Portal |
+| Periodo | [FECHA DE INICIO] al [FECHA DE FIN] |
+| Objetivo del sprint | Conectar el frontend Angular con el backend Spring Boot real, desplegar el sistema completo en la nube y notificar por correo a cada conductor registrado. |
+
+### Objetivo y planificación
+
+La meta del Sprint 4 fue permitir que un administrador registrara a un conductor desde la aplicación web publicada, que el conductor recibiera un correo con su código de acceso y que pudiera iniciar sesión e iniciar su turno utilizando el backend real.
+
+Hasta el Sprint 3, el frontend funcionaba con una API falsa (`json-server`) y con una copia dentro del navegador en la versión desplegada en Vercel. Durante este sprint se trabajó para eliminar esa dependencia y conectar el frontend con una base de datos real, de modo que la información pudiera compartirse entre administradores y conductores.
+
+### Resultado del sprint
+
+**Resultado: cumplido.** El registro de conductores, el envío del correo de bienvenida, la conexión con la base de datos en TiDB Cloud y el despliegue del frontend y del backend quedaron funcionando en producción mediante Vercel, Render y TiDB Cloud.
+
+### Historias de usuario cubiertas
+
+| Historia de usuario | Descripción | Implementación |
+|---|---|---|
+| US01, US10, US14 | Validación de identidad del conductor por su código | `GET /api/v1/employees/code/{code}` |
+| US02, US11 | Inicio de servicio (turno) | `POST /api/v1/shifts` |
+| US39 | Un conductor no puede tener dos turnos activos | Regla implementada en `ShiftService` |
+| US25, US31 | Fin de servicio con cifras finales | `PATCH /api/v1/shifts/{id}/end` |
+| US03, US05, US12, US42 | Registro de alerta de pánico, que exige un turno activo | `POST /api/v1/alerts` |
+| US34, US54, US78 | Resolución de alertas y tiempo de respuesta | `PATCH /api/v1/alerts/{id}/resolve` |
+| Mejora del Sprint 4 | Alta de conductor con correo de bienvenida | `POST /api/v1/employees` |
+
+---
+
+
+
+
+
+
+
+
 ### 5.3. Validation Interviews
 
 La entrevista de validación de Avisum se centra en el flujo de atención de alertas de emergencia. Para ello, se planteó una demostración de la aplicación web a un integrante del personal de operaciones de transporte público, con el objetivo de conocer si la información del Centro de Control le permitiría actuar ante un incidente y qué necesitaría cuando la conexión del conductor sea inestable.
