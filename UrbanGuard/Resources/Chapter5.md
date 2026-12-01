@@ -1824,6 +1824,27 @@ El trabajo se repartió entre las áreas de frontend (Carlos Blancas, Rodrigo Mi
 | Permitir que el correo sea opcional. | El conductor puede registrarse aunque no se ingrese un correo o no exista una clave de Brevo configurada. |
 
 
+
+##### Reflexiones del equipo
+
+**Aspectos positivos:**
+
+- Se logró integrar el frontend con el backend real y dejar de depender de datos simulados.
+- Se conectó la aplicación con una base de datos utilizada en producción.
+- Se completó el flujo de registro de conductores y envío de correos.
+- Se desplegaron el frontend y el backend en plataformas independientes.
+
+**Aspectos por mejorar:**
+
+- Reforzar la autenticación del conductor, ya que el acceso depende únicamente de su código.
+- Proteger la ruta `/conductor/dashboard` para permitir el acceso solo a conductores autenticados.
+- Incorporar pruebas automatizadas de integración con una base de datos de prueba.
+- Mejorar el monitoreo de disponibilidad del backend.
+- Rotar las claves de desarrollo (base de datos y Brevo) antes de la entrega final.
+
+---
+
+
 ### 5.3. Validation Interviews
 
 La entrevista de validación de Avisum se centra en el flujo de atención de alertas de emergencia. Para ello, se planteó una demostración de la aplicación web a un integrante del personal de operaciones de transporte público, con el objetivo de conocer si la información del Centro de Control le permitiría actuar ante un incidente y qué necesitaría cuando la conexión del conductor sea inestable.
