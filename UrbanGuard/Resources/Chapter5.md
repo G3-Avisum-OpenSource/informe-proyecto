@@ -1568,7 +1568,7 @@ Durante el Sprint 3, el equipo trabajó en el repositorio del backend con GitHub
 <img src="imgs/av2-evidence-commit.png">
 
 
-# 5.2.4. Sprint 4: Integración frontend-backend, despliegue en la nube y notificación por correo
+# 5.2.4. Sprint 4: 
 
 ## 5.2.4.1. Sprint Planning 4
 
@@ -1621,25 +1621,27 @@ En este apartado se identifican los integrantes responsables de cada aspecto del
 
 ---
 
-## 5.2.4.3. Sprint Backlog 4
+##### 5.2.4.3. Sprint Backlog 4
 
-Las actividades desarrolladas durante el sprint se organizaron de acuerdo con la capa o área responsable.
+El objetivo del Sprint 4 fue conectar el frontend Angular con el RESTful API real, desplegar el sistema completo en la nube (Vercel, Render y TiDB Cloud) y notificar por correo a cada conductor registrado, comprobando el flujo completo en producción.
 
-| # | Tarea | Capa | Estado |
-|---|---|---|---|
-| 1 | Agregar el campo `email` al conductor, con validación de formato. | Backend | Hecho |
-| 2 | Crear el servicio de envío de correo de bienvenida. | Backend | Hecho |
-| 3 | Enviar el correo de forma asíncrona y tolerante a fallos. | Backend | Hecho |
-| 4 | Asignar el código `EMP-###` con el menor número libre. | Backend | Hecho |
-| 5 | Pasar toda la configuración sensible a variables de entorno. | Backend | Hecho |
-| 6 | Configurar CORS para el dominio de Vercel. | Backend | Hecho |
-| 7 | Conectar MySQL en local y TiDB Cloud en producción. | Backend / Base de datos | Hecho |
-| 8 | Desactivar la API falsa y apuntar al backend real. | Frontend | Hecho |
-| 9 | Separar la configuración de desarrollo y producción. | Frontend | Hecho |
-| 10 | Agregar el campo «Correo electrónico» al formulario de conductores. | Frontend | Hecho |
-| 11 | Desplegar el backend en Render con Docker. | DevOps | Hecho |
-| 12 | Desplegar el frontend en Vercel. | DevOps | Hecho |
-| 13 | Probar el flujo completo en producción. | QA | Hecho |
+| User Story ID | Título de la historia | Task ID | Tarea | Descripción | Estimación (horas) | Responsable propuesto | Estado |
+|---|---|---|---|---|---|---|---|
+| — | Configuración de entornos | T-01 | Separar la configuración de desarrollo y producción | Crear `environment.development.ts` (API local en el puerto 9090) y `environment.ts` (API en Render), con `useFakeApi: false` en ambos para dejar de usar `json-server`. | 2 | Blancas Chavez, Carlos | Done |
+| US01, US10, US14, US51 | Verificación de identidad | T-02 | Conectar el inicio de sesión del conductor con la API | Validar el código con `GET /employees/code/{código}` y mostrar los errores 404 (código inválido) y 403 (conductor desactivado). | 3 | Blancas Chavez, Carlos | Done |
+| US15, US64, US65, US66, US67, US68 | Administración de conductores | T-03 | Conectar la gestión de conductores con la API | Listar, registrar, editar, desactivar, reactivar y eliminar conductores con los endpoints de `/employees`. | 5 | Blancas Chavez, Carlos | Done |
+| US79 (nueva) | Correo de bienvenida | T-04 | Agregar el campo correo al conductor | Agregar `email` a la entidad `Employee`, a los DTO con validación `@Email` y al formulario de conductores del frontend. | 3 | Blancas Chavez, Carlos | Done |
+| US79 (nueva) | Correo de bienvenida | T-05 | Enviar el correo de bienvenida | Crear `EmailService`, que envía por la API HTTP de Brevo el código `EMP-###`, la placa y el enlace de la aplicación; el envío es asíncrono (`@Async`) y no revierte el alta si falla. | 5 | Blancas Chavez, Carlos | Done |
+| US65, US68, US75 | Códigos de conductor | T-06 | Asignar el menor código `EMP-###` libre | Calcular el código a partir de los existentes en lugar del id autoincremental (TiDB Cloud reserva ids por bloques y generó `EMP-30002`); reutiliza los códigos de conductores eliminados. | 3 | Blancas Chavez, Carlos | Done |
+| US02, US11, US25, US26, US31, US39 | Gestión de turnos | T-07 | Conectar los turnos con la API | Iniciar el turno con `POST /shifts` y cerrarlo con `PATCH /shifts/{id}/end`, con las cifras finales. | 4 | Blancas Chavez, Carlos | Done |
+| US03, US05, US12, US34, US42, US54, US78 | Gestión de emergencias | T-08 | Conectar las alertas con la API | Registrar el pánico con `POST /alerts` (exige turno activo) y resolverlo con `PATCH /alerts/{id}/resolve`. | 4 | Blancas Chavez, Carlos | Done |
+| US06, US07, US13, US20, US32 | Monitoreo de flota | T-09 | Conectar las unidades y su ubicación con la API | Leer las unidades con `GET /bus-units` y actualizar su posición con `PATCH /bus-units/{id}/location`. | 3 | Blancas Chavez, Carlos | Done |
+| — | Base de datos de producción | T-10 | Configurar TiDB Cloud | Crear el cluster `avisum` y conectar el backend con `DB_URL`, `DB_USERNAME` y `DB_PASSWORD`, manteniendo MySQL en local. | 2 | Blancas Chavez, Carlos | Done |
+| — | Configuración segura | T-11 | Pasar la configuración sensible a variables de entorno | Definir `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, `CORS_ORIGINS`, `BREVO_API_KEY` y `APP_URL` en Render, sin claves en el repositorio. | 2 | Blancas Chavez, Carlos | Done |
+| — | Despliegue | T-12 | Desplegar el backend en Render | Publicar el API con Docker y autorizar la IP del servidor en Brevo; el API queda en `https://avisum-api.onrender.com`. | 3 | Blancas Chavez, Carlos | Done |
+| — | Despliegue | T-13 | Desplegar el frontend en Vercel | Publicar la aplicación apuntando al API de Render; queda en `https://avisum-front.vercel.app`. | 2 | Blancas Chavez, Carlos | Done |
+| US01 a US79 (transversal) | Verificación | T-14 | Probar el flujo completo en producción | Verificar el registro de conductores, el correo, el inicio de sesión, el turno y las alertas, y comprobar los registros en TiDB Cloud (incluye las pruebas del Sprint 3 que quedaron por verificar). | 6 | Blancas Chavez, Carlos | Por verificar |
+| — | Documentación del sprint | T-15 | Documentar el Sprint 4 y cerrar la documentación del Sprint 3 | Redactar las secciones del informe con las evidencias de desarrollo, ejecución, servicios y despliegue. | 4 | Blancas Chavez, Carlos | Por verificar |
 
 ---
 
