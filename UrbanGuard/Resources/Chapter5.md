@@ -1606,6 +1606,42 @@ Hasta el Sprint 3, el frontend funcionaba con una API falsa (`json-server`) y co
 
 ---
 
+## 5.2.4.2. Aspect Leaders and Collaborators
+
+En este apartado se identifican los integrantes responsables de cada aspecto del sprint y quienes colaboraron en su desarrollo.
+
+| Aspecto | Líder o responsable | Colaboradores | Actividad realizada |
+|---|---|---|---|
+| Integración del frontend con el backend | Carlos Blancas | Rodrigo Miraval, Joaquín Reyes | Conexión de Angular con los endpoints reales y desactivación de la API falsa. |
+| Desarrollo del backend | Carlos Blancas | Edson Llamozas | Registro de conductores con correo, validaciones, asignación de códigos y envío de correos. |
+| Base de datos | Edson Llamozas | Carlos Blancas | Configuración de MySQL en local y TiDB Cloud en producción. |
+| Documentación de servicios | Waldo Portal | Carlos Blancas | Documentación de los endpoints mediante Swagger. |
+| Despliegue | Carlos Blancas | Joaquín Reyes | Despliegue del backend en Render y del frontend en Vercel. |
+| Pruebas | Rodrigo Miraval | Waldo Portal, Joaquín Reyes | Verificación del flujo de registro, inicio de sesión, turnos y alertas en producción. |
+
+---
+
+## 5.2.4.3. Sprint Backlog 4
+
+Las actividades desarrolladas durante el sprint se organizaron de acuerdo con la capa o área responsable.
+
+| # | Tarea | Capa | Estado |
+|---|---|---|---|
+| 1 | Agregar el campo `email` al conductor, con validación de formato. | Backend | Hecho |
+| 2 | Crear el servicio de envío de correo de bienvenida. | Backend | Hecho |
+| 3 | Enviar el correo de forma asíncrona y tolerante a fallos. | Backend | Hecho |
+| 4 | Asignar el código `EMP-###` con el menor número libre. | Backend | Hecho |
+| 5 | Pasar toda la configuración sensible a variables de entorno. | Backend | Hecho |
+| 6 | Configurar CORS para el dominio de Vercel. | Backend | Hecho |
+| 7 | Conectar MySQL en local y TiDB Cloud en producción. | Backend / Base de datos | Hecho |
+| 8 | Desactivar la API falsa y apuntar al backend real. | Frontend | Hecho |
+| 9 | Separar la configuración de desarrollo y producción. | Frontend | Hecho |
+| 10 | Agregar el campo «Correo electrónico» al formulario de conductores. | Frontend | Hecho |
+| 11 | Desplegar el backend en Render con Docker. | DevOps | Hecho |
+| 12 | Desplegar el frontend en Vercel. | DevOps | Hecho |
+| 13 | Probar el flujo completo en producción. | QA | Hecho |
+
+---
 
 
 
