@@ -1755,6 +1755,45 @@ La solución utiliza Angular para el frontend, Spring Boot para el backend, TiDB
 | Documentación API | Swagger | https://avisum-api.onrender.com/swagger-ui.html |
 | Base de datos | TiDB Cloud | Consola privada de TiDB Cloud (acceso restringido al equipo) |
 
+
+##### Configuración de despliegue
+
+Se utilizaron variables de entorno para mantener la configuración sensible fuera del código fuente y del repositorio.
+
+| Variable | Obligatoria | Descripción | Valor por defecto |
+|---|---|---|---|
+| `DB_URL` | Producción | URL JDBC de la base de datos. | MySQL local, base `avisum`. |
+| `DB_USERNAME` | Producción | Usuario de la base de datos. | `root`. |
+| `DB_PASSWORD` | Sí | Clave de la base de datos. | Vacío. |
+| `CORS_ORIGINS` | Producción | Dominios del frontend permitidos. | `localhost:4200` y `*.vercel.app`. |
+| `BREVO_API_KEY` | Para enviar correos | Clave de la API de Brevo. | Vacío (no envía). |
+| `BREVO_SENDER_EMAIL` | No | Correo remitente verificado en Brevo. | Cuenta de Avisum. |
+| `APP_URL` | No | URL del frontend que aparece en el correo. | URL de Vercel. |
+| `PORT` | No | Puerto del servidor. | `9090`. |
+
+##### Evidencias del despliegue
+
+<img src="imgs/backend-desplegado.png">
+
+<img src="imgs/frontend_desplegado.png">
+
+<img src="imgs/database_desplegada.jpeg">
+
+- [INSERTAR CAPTURA DE LA APLICACIÓN FUNCIONANDO EN PRODUCCIÓN]
+
+##### Enlaces de los repositorios
+
+| Recurso | URL |
+|---|---|
+| Repositorio backend | https://github.com/G3-Avisum-OpenSource/avisum-backend |
+| Repositorio frontend | https://github.com/G3-Avisum-OpenSource/Avisum-Frontend-main |
+
+##### Consideraciones del entorno de producción
+
+El backend se encuentra desplegado en el plan gratuito de Render. Cuando el servicio permanece inactivo durante un tiempo, puede suspenderse; por ello, la primera petición posterior a ese periodo puede tardar hasta un minuto en responder.
+
+
+
 ### 5.3. Validation Interviews
 
 La entrevista de validación de Avisum se centra en el flujo de atención de alertas de emergencia. Para ello, se planteó una demostración de la aplicación web a un integrante del personal de operaciones de transporte público, con el objetivo de conocer si la información del Centro de Control le permitiría actuar ante un incidente y qué necesitaría cuando la conexión del conductor sea inestable.
