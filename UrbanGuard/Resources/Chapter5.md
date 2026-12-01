@@ -1800,6 +1800,29 @@ Durante el Sprint 4, el equipo trabajó de forma coordinada mediante los reposit
 
 El trabajo se repartió entre las áreas de frontend (Carlos Blancas, Rodrigo Miraval, Joaquín Reyes), backend y base de datos (Carlos Blancas, Edson Llamozas), documentación de servicios (Waldo Portal), despliegue (Carlos Blancas, Joaquín Reyes) y pruebas (Rodrigo Miraval, Waldo Portal). Las decisiones técnicas más importantes, como reemplazar Gmail SMTP por la API HTTP de Brevo o asignar el menor código `EMP-###` disponible, surgieron al encontrar problemas reales durante el despliegue y se documentaron en las secciones anteriores.
 
+##### Problemas encontrados y soluciones aplicadas
+
+| Problema encontrado | Causa identificada | Solución aplicada |
+|---|---|---|
+| El correo no se enviaba desde Render. | Render bloquea los puertos SMTP en el plan gratuito. | Se reemplazó Gmail SMTP por la API HTTP de Brevo. |
+| Brevo bloqueó las peticiones del servidor. | Brevo detectó una dirección IP nueva, correspondiente a Render. | Se autorizó la IP en la sección Security, Authorised IPs de Brevo. |
+| Error de compilación en Render: `MalformedInputException`. | `application.properties` tenía caracteres con una codificación distinta de UTF-8. | Se ajustaron los comentarios y se guardó el archivo en UTF-8. |
+| Error de compilación local: `release version 5 not supported`. | El módulo tenía configurado un nivel de lenguaje 1.5. | Se configuró Java 21 en el proyecto y en el `pom.xml`. |
+| Código de conductor `EMP-30002`. | TiDB Cloud reserva identificadores por bloques. | Se modificó la lógica para asignar el menor código disponible. |
+| El push al repositorio del backend apuntaba a un repositorio inexistente. | El remoto tenía configurado un nombre antiguo (`avisum-back`). | Se corrigió el remoto a `avisum-backend`. |
+| El frontend no permitía subir cambios. | El repositorio remoto ya tenía commits de otros integrantes. | Se ejecutó `git pull` para integrar los cambios antes del `git push`. |
+| Primera petición lenta en producción. | El plan gratuito de Render suspende el servicio por inactividad. | Se documentó esta limitación y se consideró utilizar un monitor de disponibilidad. |
+
+##### Decisiones técnicas tomadas en equipo
+
+| Decisión | Motivo |
+|---|---|
+| Utilizar la API HTTP de Brevo en lugar de Gmail SMTP. | Render bloquea los puertos SMTP 25, 465 y 587 en el plan gratuito. |
+| Ejecutar el envío del correo de manera asíncrona mediante `@Async`. | Evitar que el registro del conductor espere la respuesta del servidor de correo. |
+| Mantener el registro del conductor aunque falle el envío del correo. | El error de correo no debe revertir el alta del conductor y queda registrado en el log. |
+| Guardar las claves mediante variables de entorno. | Evitar exponer información sensible en el repositorio. |
+| Permitir que el correo sea opcional. | El conductor puede registrarse aunque no se ingrese un correo o no exista una clave de Brevo configurada. |
+
 
 ### 5.3. Validation Interviews
 
