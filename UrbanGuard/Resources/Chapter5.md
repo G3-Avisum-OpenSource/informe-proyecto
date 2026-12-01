@@ -1717,7 +1717,43 @@ El backend mantiene una organización por contextos, siguiendo un estilo DDD. Ca
 
 
 
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
+Durante el Sprint 4 se desplegaron los componentes principales de Avisum para permitir que el sistema funcionara en un entorno de producción.
+
+##### Arquitectura del despliegue
+
+La solución utiliza Angular para el frontend, Spring Boot para el backend, TiDB Cloud como base de datos y Brevo para el envío de correos electrónicos.
+
+```text
+ ┌──────────────┐       HTTPS       ┌──────────────────┐
+ │  Navegador   │ ────────────────► │  Vercel          │
+ │  (usuario)   │                   │  Angular 22      │
+ └──────────────┘                   └────────┬─────────┘
+                                             │ API REST
+                                             ▼
+                                    ┌──────────────────┐
+                                    │  Render          │
+                                    │  Spring Boot 4   │
+                                    │  Java 21         │
+                                    └───────┬──────────┘
+                                            │
+                          ┌─────────────────┴─────────────────┐
+                          ▼                                   ▼
+                 ┌────────────────┐                  ┌────────────────┐
+                 │ TiDB Cloud     │                  │ Brevo          │
+                 │ (MySQL)        │                  │ API de correo  │
+                 └────────────────┘                  └────────────────┘
+```
+
+##### Servicios desplegados
+
+| Componente | Plataforma | Enlace |
+|---|---|---|
+| Frontend | Vercel | https://avisum-front.vercel.app |
+| Backend | Render | https://avisum-api.onrender.com/api/v1 |
+| Documentación API | Swagger | https://avisum-api.onrender.com/swagger-ui.html |
+| Base de datos | TiDB Cloud | Consola privada de TiDB Cloud (acceso restringido al equipo) |
 
 ### 5.3. Validation Interviews
 
