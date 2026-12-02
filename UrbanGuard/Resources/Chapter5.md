@@ -1567,6 +1567,7 @@ Durante el Sprint 3, el equipo trabajó en el repositorio del backend con GitHub
 
 <img src="imgs/av2-evidence-commit.png">
 
+--
 
 # 5.2.4. Sprint 4: 
 
@@ -1669,8 +1670,10 @@ Se incorporó el campo de correo electrónico al formulario de registro de condu
 
 **Evidencia visual:**
 
-- [INSERTAR CAPTURA DEL FORMULARIO DE REGISTRO DE CONDUCTORES]
-- [INSERTAR CAPTURA DEL CAMPO DE CORREO ELECTRÓNICO]
+<img src="imgs/s42.png">
+
+
+<img src="imgs/S43.png">
 
 ### 3. Servicio de correo de bienvenida
 
@@ -1685,7 +1688,7 @@ El correo contiene:
 
 **Evidencia visual:**
 
-- [INSERTAR CAPTURA DEL CORREO DE BIENVENIDA RECIBIDO]
+<img src="imgs/S44.png">
 
 ### 4. Asignación del código de conductor
 
@@ -1712,8 +1715,7 @@ El backend mantiene una organización por contextos, siguiendo un estilo DDD. Ca
 
 **Evidencia visual:**
 
-- [INSERTAR CAPTURA DE LA ESTRUCTURA DEL PROYECTO BACKEND]
-- [INSERTAR CAPTURA DE LOS CAMBIOS DE CÓDIGO O COMMITS RELEVANTES]
+<img src="imgs/S45.png">
 
 ---
 ## 5.2.4.5. Execution Evidence for Sprint Review
@@ -1748,12 +1750,20 @@ En esta sección se muestran las pruebas realizadas para comprobar que las funci
 
 **Evidencias visuales:**
 
-- [INSERTAR CAPTURA DEL CONDUCTOR REGISTRADO]
-- [INSERTAR CAPTURA DEL INICIO DE SESIÓN DEL CONDUCTOR]
-- [INSERTAR CAPTURA DEL TURNO INICIADO]
-- [INSERTAR CAPTURA DE LA ALERTA EN EL PANEL DE ADMINISTRACIÓN]
-- [INSERTAR CAPTURA DE LOS REGISTROS EN LA BASE DE DATOS]
+-  CONDUCTOR REGISTRADO
+  <img src="imgs/S46.png">
+  
+-  INICIO DE SESIÓN DEL CONDUCTOR
 
+  <img src="imgs/S47.png">
+  
+- ALERTA EN EL PANEL DE ADMINISTRACIÓN DEL NUEVO CONDUCTOR
+
+<img src="imgs/S48.png">
+
+- REGISTROS EN LA BASE DE DATOS
+
+<img src="imgs/S49.png">
 ---
 
 
@@ -1819,7 +1829,8 @@ Se utilizaron variables de entorno para mantener la configuración sensible fuer
 
 <img src="imgs/database_desplegada.jpeg">
 
-- [INSERTAR CAPTURA DE LA APLICACIÓN FUNCIONANDO EN PRODUCCIÓN]
+<img src="imgs/s41.png">
+
 
 ##### Enlaces de los repositorios
 
