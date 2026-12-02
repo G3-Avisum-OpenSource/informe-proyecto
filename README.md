@@ -286,22 +286,26 @@ En Ingeniería de Software el logro contribuye a alcanzar el Student Outcome EAC
         <strong>Llamozas Diaz, Edson Diego</strong><br>
         <em>AV1:</em> Participó en la planificación y desarrollo de las actividades iniciales, colaborando en la documentación de servicios y en la organización de las evidencias del proyecto.<br>
         <em>TB1:</em> Lideró las actividades relacionadas con la implementación y documentación de los servicios asignados, coordinando con el equipo para mantener una estructura técnica consistente.<br>
-        <em>AV2:</em> Lideró la implementación de los servicios de alertas de pánico en el backend, coordinando con el equipo el formato de los datos y su consumo desde la aplicación web.<br><br>
+        <em>AV2:</em> Lideró la implementación de los servicios de alertas de pánico en el backend, coordinando con el equipo el formato de los datos y su consumo desde la aplicación web.<br>
+        <em>TB2:</em> Lideró la implementación del correo de bienvenida a los conductores y de la asignación de códigos EMP-###, coordinando con el equipo el formato del mensaje y la regla de reutilización de códigos, y apoyó la configuración de la base de datos TiDB Cloud.<br><br>
         <strong>Reyes Muñoz, Joaquin Leonardo</strong><br>
         <em>AV1:</em> Colaboró en el desarrollo de las funcionalidades iniciales y en la organización de las evidencias de desarrollo, participando activamente en la coordinación del equipo.<br>
         <em>TB1:</em> Lideró el desarrollo de las funcionalidades correspondientes a su módulo, coordinando con los demás integrantes la integración de los componentes implementados.<br>
-        <em>AV2:</em> Lideró la implementación de los servicios de gestión de unidades en el backend, coordinando con el equipo la integración de los endpoints con el área del administrador.<br><br>
+        <em>AV2:</em> Lideró la implementación de los servicios de gestión de unidades en el backend, coordinando con el equipo la integración de los endpoints con el área del administrador.<br>
+        <em>TB2:</em> Lideró la configuración de los entornos de desarrollo y producción del frontend, la conexión de las unidades y su ubicación con el API y el despliegue de la aplicación en Vercel, coordinando con el equipo la dirección del API que consume cada entorno.<br><br>
         <strong>Blancas Chavez, Carlos Franco</strong><br>
         <em>AV1:</em> Lideró la planificación y organización del Sprint Backlog 1, coordinando la distribución de tareas y el desarrollo de las actividades iniciales del proyecto.<br>
         <em>TB1:</em> Lideró el desarrollo de las funcionalidades asignadas a su módulo, coordinando su integración con los demás componentes desarrollados por el equipo.<br>
-        <em>AV2:</em> Lideró la configuración del repositorio del backend, la base de datos en la nube (TiDB Cloud) y el despliegue del servicio en Render, coordinando con el equipo la publicación del código y la configuración de las variables de entorno.<br><br>
+        <em>AV2:</em> Lideró la configuración del repositorio del backend, la base de datos en la nube (TiDB Cloud) y el despliegue del servicio en Render, coordinando con el equipo la publicación del código y la configuración de las variables de entorno.<br>
+        <em>TB2:</em> Lideró la integración completa entre el frontend y el backend, el despliegue final en Render y Vercel y la configuración de las variables de entorno, coordinando con el equipo la publicación de los cambios en GitHub y la resolución de los incidentes encontrados durante el despliegue.<br><br>
         <strong>Portal Inga, Waldo Alonso</strong><br>
         <em>AV1:</em> Participó en la implementación de las funcionalidades iniciales y en la preparación de las evidencias de ejecución, colaborando con el equipo en la validación de los resultados.<br>
         <em>TB1:</em> Lideró las actividades de implementación y validación correspondientes a su módulo, coordinando con los demás integrantes para garantizar el correcto funcionamiento de las funcionalidades.<br>
-        <em>AV2:</em> Lideró la implementación de los servicios de ubicación en el backend y su validación mediante Swagger UI, coordinando con el equipo la verificación del correcto funcionamiento del API.
+        <em>AV2:</em> Lideró la implementación de los servicios de ubicación en el backend y su validación mediante Swagger UI, coordinando con el equipo la verificación del correcto funcionamiento del API.<br>
+        <em>TB2:</em> Lideró la actualización de la documentación del API desplegado en Swagger UI y la validación de los servicios en producción, coordinando con el equipo el registro de las pruebas y sus evidencias.
       </td>
       <td>
-        A lo largo de AV1, TB1 y AV2, el equipo demostró liderazgo compartido al distribuir responsabilidades según las fortalezas técnicas de cada integrante. En AV1 el liderazgo se concentró en la planificación, organización y desarrollo inicial del proyecto; en TB1 se orientó hacia la implementación e integración de las funcionalidades; y en AV2 se enfocó en el backend, donde cada integrante lideró un grupo de servicios del API y se coordinó el despliegue en la nube. Esta progresión evidencia que el equipo no dependió de un único líder, sino que cada integrante asumió responsabilidades de liderazgo en su área y colaboró con los demás para cumplir el objetivo común.
+        A lo largo de AV1, TB1, AV2 y TB2, el equipo demostró liderazgo compartido al distribuir responsabilidades según las fortalezas técnicas de cada integrante. En AV1 el liderazgo se concentró en la planificación, organización y desarrollo inicial del proyecto; en TB1 se orientó hacia la implementación e integración de las funcionalidades; en AV2 se enfocó en el backend, donde cada integrante lideró un grupo de servicios del API; y en TB2 se orientó a la integración final entre frontend y backend y al despliegue en la nube, donde los integrantes lideraron partes del flujo completo (correo de bienvenida, unidades, despliegue y validación). Esta progresión evidencia que el equipo no dependió de un único líder, sino que cada integrante asumió responsabilidades de liderazgo en su área y colaboró con los demás para cumplir el objetivo común.
       </td>
     </tr>
     <tr>
@@ -314,22 +318,26 @@ En Ingeniería de Software el logro contribuye a alcanzar el Student Outcome EAC
         <strong>Llamozas Diaz, Edson Diego</strong><br>
         <em>AV1:</em> Colaboró en la organización de la documentación y evidencias del proyecto, manteniendo comunicación con los integrantes para cumplir las actividades asignadas.<br>
         <em>TB1:</em> Planificó y desarrolló las tareas relacionadas con los servicios asignados, coordinando con el equipo para mantener consistencia entre los diferentes módulos.<br>
-        <em>AV2:</em> Documentó los servicios de alertas de pánico del backend y registró las evidencias de su funcionamiento para la revisión del sprint.<br><br>
+        <em>AV2:</em> Documentó los servicios de alertas de pánico del backend y registró las evidencias de su funcionamiento para la revisión del sprint.<br>
+        <em>TB2:</em> Documentó el envío del correo de bienvenida y la regla de asignación del menor código EMP-### libre, incluyendo el incidente del código generado por TiDB Cloud y su solución, junto con las evidencias del correo recibido.<br><br>
         <strong>Reyes Muñoz, Joaquin Leonardo</strong><br>
         <em>AV1:</em> Participó en las actividades de desarrollo y colaboró en la recopilación de evidencias, manteniendo comunicación constante con los demás integrantes para cumplir las tareas planificadas.<br>
         <em>TB1:</em> Planificó e implementó las tareas correspondientes a su módulo, colaborando en la integración de funcionalidades y en los ajustes necesarios para alcanzar los objetivos del Sprint 2.<br>
-        <em>AV2:</em> Documentó los servicios de gestión de unidades del backend y colaboró en la revisión de las evidencias del Sprint 3.<br><br>
+        <em>AV2:</em> Documentó los servicios de gestión de unidades del backend y colaboró en la revisión de las evidencias del Sprint 3.<br>
+        <em>TB2:</em> Documentó la configuración de los entornos del frontend y el despliegue en Vercel, y registró las evidencias de la conexión de las unidades con el API.<br><br>
         <strong>Blancas Chavez, Carlos Franco</strong><br>
         <em>AV1:</em> Colaboró con el equipo en la planificación del Sprint Backlog 1 y en la distribución de actividades, promoviendo una organización clara de las responsabilidades.<br>
         <em>TB1:</em> Planificó e implementó las tareas asignadas, colaborando en la integración de los módulos y realizando las validaciones necesarias para cumplir con los objetivos establecidos.<br>
-        <em>AV2:</em> Documentó paso a paso el despliegue del backend en la nube (TiDB Cloud y Render), incluyendo la configuración, las variables de entorno, el incidente encontrado durante el despliegue y su solución, junto con las evidencias de verificación.<br><br>
+        <em>AV2:</em> Documentó paso a paso el despliegue del backend en la nube (TiDB Cloud y Render), incluyendo la configuración, las variables de entorno, el incidente encontrado durante el despliegue y su solución, junto con las evidencias de verificación.<br>
+        <em>TB2:</em> Redactó la documentación del Sprint 4 (Sprint Backlog, evidencias de desarrollo, ejecución, servicios y despliegue) y actualizó el Product Backlog con las historias nuevas y modificadas, dejando registrados los incidentes encontrados y su solución.<br><br>
         <strong>Portal Inga, Waldo Alonso</strong><br>
         <em>AV1:</em> Participó en la ejecución de las tareas asignadas y en la recopilación de evidencias de ejecución, contribuyendo al seguimiento de los avances del equipo.<br>
         <em>TB1:</em> Participó en la implementación y validación de las funcionalidades correspondientes a su módulo, coordinando con el equipo para identificar y resolver problemas durante la integración.<br>
-        <em>AV2:</em> Documentó la verificación de los servicios de ubicación del backend mediante Swagger UI, registrando las pruebas realizadas y sus resultados.
+        <em>AV2:</em> Documentó la verificación de los servicios de ubicación del backend mediante Swagger UI, registrando las pruebas realizadas y sus resultados.<br>
+        <em>TB2:</em> Documentó la verificación del API desplegado mediante Swagger UI, incluyendo el campo de correo del conductor, y registró las pruebas realizadas en producción y sus resultados.
       </td>
       <td>
-        El equipo mantuvo un entorno colaborativo e inclusivo durante AV1, TB1 y AV2 mediante reuniones de planificación, división de tareas por sprint, uso de ramas en GitHub, seguimiento en Trello y revisión constante de evidencias. Las metas evolucionaron desde una primera organización y desarrollo inicial en AV1, hacia la implementación e integración de funcionalidades en TB1 y, en AV2, hacia el desarrollo, la documentación y el despliegue en la nube del backend. La participación de cada integrante demuestra que el equipo planificó, comunicó avances, resolvió dependencias y cumplió objetivos incrementales durante el desarrollo del proyecto.
+        El equipo mantuvo un entorno colaborativo e inclusivo durante AV1, TB1, AV2 y TB2 mediante reuniones de planificación, división de tareas por sprint, uso de ramas en GitHub, seguimiento en Trello y revisión constante de evidencias. Las metas evolucionaron desde una primera organización y desarrollo inicial en AV1, hacia la implementación e integración de funcionalidades en TB1, el desarrollo y despliegue del backend en AV2 y, en TB2, hacia la integración final del sistema completo en producción, con documentación de los incidentes y sus soluciones. La participación de cada integrante demuestra que el equipo planificó, comunicó avances, resolvió dependencias y cumplió objetivos incrementales durante todo el desarrollo del proyecto.
       </td>
     </tr>
   </tbody>
