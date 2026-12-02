@@ -47,11 +47,12 @@ Proyecto
 
 | Integrante | Secciones principales del informe |
 |---|---|
-| Blancas Chavez, Carlos Franco | Sprint 1: Sprint Planning 1 (preparación), estructura base del Landing Page, funcionalidades interactivas y configuración del despliegue en Vercel (T-02, T-03, T-04) · Sprint 2: implementación del frontend de la Web Application para las áreas de conductor y administrador separadas por rol · API falsa con json-server · Software Deployment Evidence for Sprint Review (5.2.2.7) |
-| Llamozas Diaz, Edson Diego | Sprint 1: integración de contenido del Landing Page (T-06) y liderazgo de la corrección de contenido · Capítulo II: narración del Storytelling del Big Picture EventStorming (Paso 10) · Sprint 2: implementación del sistema de notificaciones e historial de turnos · apoyo en la documentación de las funcionalidades desarrolladas durante el Sprint 2 |
-| Miraval Pomalaya, Rodrigo Jesus | Sprint 1: revisión y validación del Landing Page (T-07) y liderazgo de la corrección de contenido · Sprint 2: implementación de la gestión de conductores y asignación de unidades · documentación de las funcionalidades relacionadas con la administración de conductores |
-| Portal Inga, Waldo Alonso | Sprint 1: configuración inicial del repositorio (T-01) y liderazgo de la configuración del repositorio y CI/CD · Sprint 2: implementación de métricas y funcionalidades de monitoreo · sincronización en vivo entre pestañas y apoyo en la integración de los módulos de la Web Application |
-| Reyes Muñoz, Joaquin Leonardo | Sprint 1: implementación de la navegación del Landing Page (T-05) y liderazgo de la corrección de contenido · Sprint 2: integración y validación de las funcionalidades de la Web Application · Execution Evidence for Sprint Review (5.2.2.5) · apoyo en la documentación y revisión de las funcionalidades implementadas |
+| Blancas Chavez, Carlos Franco | Sprint 1: Sprint Planning 1 (preparación), estructura base del Landing Page, funcionalidades interactivas y configuración del despliegue en Vercel (T-02, T-03, T-04) · Sprint 2: implementación del frontend de la Web Application para las áreas de conductor y administrador separadas por rol · API falsa con json-server · Software Deployment Evidence for Sprint Review (5.2.2.7) · Sprint 3: configuración del repositorio del backend, base de datos en la nube (TiDB Cloud) y despliegue en Render · documentación paso a paso del despliegue (5.2.3.7) · Sprint 4: integración completa entre frontend y backend, variables de entorno, despliegue final en Render y Vercel y redacción de la documentación del Sprint 4 |
+| Llamozas Diaz, Edson Diego | Sprint 1: integración de contenido del Landing Page (T-06) y liderazgo de la corrección de contenido · Capítulo II: narración del Storytelling del Big Picture EventStorming (Paso 10) · Sprint 2: implementación del sistema de notificaciones e historial de turnos · apoyo en la documentación de las funcionalidades desarrolladas durante el Sprint 2 · Sprint 3: servicios de alertas de pánico del backend y su documentación · Sprint 4: correo de bienvenida a los conductores, asignación de códigos EMP-### y apoyo en la configuración de TiDB Cloud |
+| Miraval Pomalaya, Rodrigo Jesus | Sprint 1: revisión y validación del Landing Page (T-07) y liderazgo de la corrección de contenido · Sprint 2: implementación de la gestión de conductores y asignación de unidades · documentación de las funcionalidades relacionadas con la administración de conductores · Sprint 3: servicios de gestión de conductores del backend y su documentación |
+| Portal Inga, Waldo Alonso | Sprint 1: configuración inicial del repositorio (T-01) y liderazgo de la configuración del repositorio y CI/CD · Sprint 2: implementación de métricas y funcionalidades de monitoreo · sincronización en vivo entre pestañas y apoyo en la integración de los módulos de la Web Application · Sprint 3: servicios de ubicación del backend y verificación del API con Swagger UI · Sprint 4: actualización de la documentación del API desplegado en Swagger UI y validación de los servicios en producción |
+| Reyes Muñoz, Joaquin Leonardo | Sprint 1: implementación de la navegación del Landing Page (T-05) y liderazgo de la corrección de contenido · Sprint 2: integración y validación de las funcionalidades de la Web Application · Execution Evidence for Sprint Review (5.2.2.5) · apoyo en la documentación y revisión de las funcionalidades implementadas · Sprint 3: servicios de gestión de unidades (buses) del backend y su documentación · Sprint 4: configuración de los entornos de desarrollo y producción del frontend, conexión de unidades y ubicación con el API y despliegue en Vercel |
+
 ---
 </div>
 
@@ -65,6 +66,9 @@ Proyecto
 | AV1 | 20/09/2026 | Todos los integrantes | Primera Version |
 | TB1 | 09/10/2026 | Todos los integrantes | Primera Version |
 | AV2 | 12/11/2026 | Todos los integrantes | Segunda Version: backend, despliegue en la nube y evidencias del Sprint 3 |
+| TB2 | DD/12/2026 | Todos los integrantes | Tercera Version: integración del frontend con el backend, despliegue final (Vercel, Render y TiDB Cloud), correo de bienvenida y evidencias del Sprint 4 |
+
+</div>
 
 ---
 
@@ -76,7 +80,7 @@ El presente apartado tiene como finalidad evidenciar el trabajo colaborativo rea
 
 A partir de este repositorio, se analiza la participación de los integrantes mediante indicadores como la distribución de tareas, la frecuencia de contribuciones, la revisión de contenidos y la integración progresiva de los entregables desarrollados durante el avance del proyecto.
 
-En el contexto de la entrega correspondiente a AV1, el análisis de colaboración permite visualizar el aporte individual de cada miembro del equipo, sustentado en los registros de GitHub, la organización de responsabilidades y la evolución del informe. Este seguimiento busca demostrar una distribución ordenada del trabajo, la consistencia en la documentación y el cumplimiento de las actividades asignadas.
+En el contexto de las entregas AV1, TB1, AV2 y TB2, el análisis de colaboración permite visualizar el aporte individual de cada miembro del equipo, sustentado en los registros de GitHub, la organización de responsabilidades y la evolución del informe. Este seguimiento busca demostrar una distribución ordenada del trabajo, la consistencia en la documentación y el cumplimiento de las actividades asignadas.
 
 ### AV1
 
@@ -90,7 +94,7 @@ Asimismo, todos los integrantes participaron activamente en la construcción del
 
 ## TB1
 
-Durante la elaboración de la tb1, el equipo estructuró la elaboración del informe mediante una distribución de tareas por secciones. Esta organización permitió trabajar simultáneamente en actividades de la spint 2, todos los integrantes contribuyeron activamente al proceso, realizando aportes constantes que favorecieron la coherencia y alineación entre las diferentes secciones del documento
+Durante la elaboración de la TB1, el equipo estructuró la elaboración del informe mediante una distribución de tareas por secciones. Esta organización permitió trabajar simultáneamente en actividades del Sprint 2, y todos los integrantes contribuyeron activamente al proceso, realizando aportes constantes que favorecieron la coherencia y alineación entre las diferentes secciones del documento.
 
 <img src="UrbanGuard/Resources/imgs/tb1-evidence-commit.png">
 
@@ -102,25 +106,33 @@ El proceso se realizó de forma incremental: primero se construyeron y probaron 
 
 <img src="UrbanGuard/Resources/imgs/av2-evidence-commit.png">
 
+## TB2
+
+Durante la elaboración de la entrega TB2, correspondiente al Sprint 4, el equipo organizó el trabajo en torno a la integración final del sistema: conectar el frontend Angular con el API real, desplegar la aplicación completa en la nube y notificar por correo a cada conductor registrado. Las tareas se distribuyeron por áreas del flujo (entornos y despliegue del frontend, servicios y correo de bienvenida del backend, configuración de la base de datos y documentación del API), mientras que la integración y el despliegue final se coordinaron de forma conjunta.
+
+El proceso se realizó de forma incremental: primero se separaron los entornos de desarrollo y producción del frontend, luego se conectaron los módulos con el API (conductores, turnos, alertas y unidades), después se incorporó el correo de bienvenida y la regla de asignación del menor código EMP-### libre, y finalmente se desplegó el frontend en Vercel y el backend en Render sobre TiDB Cloud. Los incidentes encontrados durante el despliegue y su solución quedaron registrados en la documentación del sprint. Los aportes continuos de los integrantes se reflejan en los commits registrados en los repositorios.
+
+<img src="UrbanGuard/Resources/imgs/tb2-evidence-commit.png">
+
 ## Repositorio del Landing Page
 
  **URL:** https://github.com/G3-Avisum-OpenSource/avisum-landing
 
 Durante el Sprint 1, el equipo realizó commits en el repositorio del Landing Page abarcando desde la estructura inicial hasta el despliegue en producción. A continuación se detalla la participación por integrante:
 
-Durante el desarrollo del Sprint 3 se implemento una nueva version de la Landing Page : https://avisum-landing.vercel.app/
+Durante el desarrollo del Sprint 3 se implementó una nueva versión de la Landing Page: https://avisum-landing.vercel.app/
 
 ### Contribuciones por integrante
 
 | Integrante | GitHub Username | Área de contribución |
 |---|---|---|
-|Miraval Pomalaya, Rodrigo Jesus  | RodMiraval | Diseño visual de secciones · Ajustes de interfaz |
+| Miraval Pomalaya, Rodrigo Jesus | RodMiraval | Diseño visual de secciones · Ajustes de interfaz |
 | Llamozas Diaz, Edson Diego | DiegoLlamozas | Integración y consolidación de secciones · Despliegue |
 | Blancas Chávez, Carlos Franco | CarlosBlancas969 | Implementación de secciones principales · Navbar · Hero · Características |
-|Reyes Muñoz, Joaquin Leonardo | JoakoRM | Diseño de secciones · Cómo funciona · Segmentos |
-|Portal Inga, Waldo Alonso | apiw-07 | Diseño de secciones · Cómo funciona · Segmentos |
+| Reyes Muñoz, Joaquin Leonardo | JoakoRM | Diseño de secciones · Cómo funciona · Segmentos |
+| Portal Inga, Waldo Alonso | apiw-07 | Diseño de secciones · Cómo funciona · Segmentos |
 
-----
+---
 
 # Repositorio del Frontend
 
@@ -130,11 +142,11 @@ Durante el desarrollo del Sprint 3 se implemento una nueva version de la Landing
 
 | Integrante | GitHub Username | Área de contribución |
 |---|---|---|
-| Blancas Chavez, Carlos Franco | CarlosBlancas969 | Área del conductor, mapa del administrador y despliegue en Vercel |
-| Llamozas Diaz, Edson Diego | DiegoLlamozas | Botón de pánico y notificaciones |
+| Blancas Chavez, Carlos Franco | CarlosBlancas969 | Área del conductor, mapa del administrador y despliegue en Vercel · Sprint 4: conexión del frontend con el API real (conductores, turnos y alertas) y campo de correo en el formulario de conductores |
+| Llamozas Diaz, Edson Diego | DiegoLlamozas | Botón de pánico y notificaciones · Sprint 4: campo de correo del conductor en el registro |
 | Miraval Pomalaya, Rodrigo Jesus | RodMiraval | Gestión de conductores |
 | Portal Inga, Waldo Alonso | apiw-07 | Gestión de conductores y mapa del conductor |
-| Reyes Muñoz, Joaquin Leonardo | JoakoRM | Área del administrador y mapa del conductor |
+| Reyes Muñoz, Joaquin Leonardo | JoakoRM | Área del administrador y mapa del conductor · Sprint 4: entornos de desarrollo y producción, conexión de unidades y ubicación con el API y despliegue en Vercel |
 
 ---
 
@@ -146,13 +158,11 @@ Durante el desarrollo del Sprint 3 se implemento una nueva version de la Landing
 
 | Integrante | GitHub Username | Área de contribución |
 |---|---|---|
-| Blancas Chavez, Carlos Franco | CarlosBlancas969 | Configuración del repositorio, base de datos en la nube (TiDB Cloud) y despliegue en Render |
-| Llamozas Diaz, Edson Diego | DiegoLlamozas | Servicios de alertas de pánico |
+| Blancas Chavez, Carlos Franco | CarlosBlancas969 | Configuración del repositorio, base de datos en la nube (TiDB Cloud) y despliegue en Render · Sprint 4: variables de entorno, CORS y despliegue final |
+| Llamozas Diaz, Edson Diego | DiegoLlamozas | Servicios de alertas de pánico · Sprint 4: correo de bienvenida (EmailService con Brevo) y asignación del menor código EMP-### libre |
 | Miraval Pomalaya, Rodrigo Jesus | RodMiraval | Servicios de gestión de conductores |
-| Portal Inga, Waldo Alonso | apiw-07 | Servicios de ubicación y verificación del API con Swagger |
+| Portal Inga, Waldo Alonso | apiw-07 | Servicios de ubicación y verificación del API con Swagger · Sprint 4: actualización de la documentación Swagger con el campo de correo del conductor |
 | Reyes Muñoz, Joaquin Leonardo | JoakoRM | Servicios de gestión de unidades (buses) |
-
-
 ---
 # Contenido
 
