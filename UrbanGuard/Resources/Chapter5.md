@@ -1670,7 +1670,7 @@ Se incorporó el campo de correo electrónico al formulario de registro de condu
 
 **Evidencia visual:**
 
-<img src="imgs/s42.png">
+<img src="imgs/S42.png">
 
 
 <img src="imgs/S43.png">
