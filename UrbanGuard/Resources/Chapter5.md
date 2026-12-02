@@ -1734,7 +1734,26 @@ En esta sección se muestran las pruebas realizadas para comprobar que las funci
 | 9 | Registrar una alerta de pánico sin turno activo. | El backend rechaza la operación. | Pendiente de verificar |
 | 10 | Verificar los datos en la base de datos. | Los registros coinciden con lo mostrado en la aplicación web. | Pendiente de verificar |
 
+### Flujo funcional del sprint
 
+1. El administrador registra un conductor desde la aplicación web.
+2. El backend almacena sus datos y le asigna un código `EMP-###`.
+3. El sistema envía el correo de bienvenida mediante Brevo.
+4. El conductor recibe su código de acceso y los datos de su unidad asignada.
+5. El conductor inicia sesión utilizando el código recibido.
+6. El conductor inicia su turno.
+7. El conductor puede registrar una alerta de pánico durante un turno activo.
+8. La alerta se refleja en el panel de administración.
+
+**Evidencias visuales:**
+
+- [INSERTAR CAPTURA DEL CONDUCTOR REGISTRADO]
+- [INSERTAR CAPTURA DEL INICIO DE SESIÓN DEL CONDUCTOR]
+- [INSERTAR CAPTURA DEL TURNO INICIADO]
+- [INSERTAR CAPTURA DE LA ALERTA EN EL PANEL DE ADMINISTRACIÓN]
+- [INSERTAR CAPTURA DE LOS REGISTROS EN LA BASE DE DATOS]
+
+---
 
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
