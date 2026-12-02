@@ -1959,6 +1959,21 @@ Durante la validación del prototipo funcional de Avisum, Juan Diego destacó qu
 **Resumen de la entrevista:**
 Durante la entrevista de validación se presentó a Diego Fernández Rojas, asistente de operaciones del Corredor Azul, el flujo de atención de alertas en Avisum. La demostración mostró cómo el conductor activa el botón de pánico y cómo el personal de monitoreo recibe la alerta, identifica la unidad, consulta su ubicación y marca el incidente como resuelto desde el Centro de Control. Las respuestas de ejemplo plantean que, para atender una alerta, el operador necesita ver la unidad, la ubicación, la hora y, si se conoce, el tipo de incidente. Si llegan varias alertas a la vez, se priorizarían las de mayor riesgo para el conductor o los pasajeros y, entre las de gravedad similar, las que llevan más tiempo sin atención. En zonas con poca señal, sería útil que el conductor pudiera distinguir si la alerta sigue pendiente o ya llegó a la central, y que el operador viera cuándo se actualizó por última vez la ubicación. Antes de cerrar el caso, el equipo confirmaría con el conductor o el supervisor de ruta que el incidente fue atendido y registraría quién intervino, qué acciones tomó y a qué hora se cerró. Avisum se incorporaría al inicio del protocolo, al recibir el aviso y ubicar la unidad, con la posibilidad de asignar un responsable a cada alerta para evitar duplicar la coordinación.
 
+
+**Entrevistado: Carlos Ramírez Torres**
+
+- **Edad: 26 años**
+- **Cargo: Operador del Centro de Monitoreo**
+- **Empresa: Consorcio Transporte Arequipa S. A.**
+- **Sector: Transporte público**
+- **Experiencia: 3 años**
+- **Fecha y duración de la entrevista de validación: 2 de diciembre de 2026 | Duración: 6 minutos y 20 segundos**
+- **Link del video: https://youtu.be/Oyynb8U-Gak**
+
+<img src="imgs/validacionentrevista2.png">
+
+**Resumen de la entrevista:**
+Durante la presentación de Avisum, Carlos Ramírez Torres consideró que el Centro de Control permite identificar las unidades y consultar las alertas de emergencia. Sugirió resaltar las alertas pendientes con colores y textos claros para reconocerlas rápidamente. Señaló que la unidad y su ubicación permiten iniciar la coordinación, y recomendó incluir la hora del aviso, el contacto del conductor y el tipo de incidente. Respecto al mapa, propuso mostrar una dirección o punto de referencia y la hora de la última actualización. Finalmente, planteó asignar un responsable a cada alerta y registrar las acciones realizadas, confirmando con el conductor o supervisor que la situación fue atendida antes de cerrar el caso.
 #### 5.3.3. Evaluaciones según heurísticas
 
 Se realizó una revisión preliminar del flujo documentado de alertas mediante la aplicación de tres heurísticas de usabilidad de Nielsen. La evaluación se centró en los elementos que presenta la interfaz durante la generación, recepción, seguimiento y resolución de una alerta de pánico.
