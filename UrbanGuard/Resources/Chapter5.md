@@ -1930,15 +1930,15 @@ Durante la sesión de validación se presentó al entrevistado el prototipo func
 
 - **Edad: 25 años** 
 - **Cargo: Conductor de bus** 
-- **Empresa:  ** 
 - **Sector: San Juan de Lurigancho ** 
 - **Experiencia: 1 año** 
-- **Fecha y duración de la entrevista de validación: 1 de diciembre de 2026 | Duración: ** 
-- **Link del video: ** 
+- **Fecha y duración de la entrevista de validación: 1 de diciembre de 2026 | Duración: 9 minutos y 48 segundos** 
+- **Link del video: https://youtu.be/JX5pXrEP5mU** 
 
-<img src="imgs/validacionentrevista2.png">
+<img src="imgs/validacionentrevista3.png">
 
 **Resumen de la entrevista:**
+Durante la validación del prototipo funcional de Avisum, Juan Diego destacó que la plataforma es muy intuitiva, ordenada y fácil de usar para cualquier conductor, valorando especialmente el monitoreo GPS constante, el reporte final de turno y el envío inmediato de alertas de pánico a la policía y la central. Como mejora, sugirió integrar notificaciones hacia servicios de ambulancias o emergencias médicas, y recomendó mantener separadas las secciones de Gestión de conductores y Asignación de unidades para conservar el orden. Finalmente, aprobó la propuesta y señaló que sí la utilizaría en su jornada diaria.
 
 ---
 
