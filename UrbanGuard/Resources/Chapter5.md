@@ -1715,6 +1715,24 @@ El backend mantiene una organización por contextos, siguiendo un estilo DDD. Ca
 - [INSERTAR CAPTURA DE LOS CAMBIOS DE CÓDIGO O COMMITS RELEVANTES]
 
 ---
+## 5.2.4.5. Execution Evidence for Sprint Review
+
+En esta sección se muestran las pruebas realizadas para comprobar que las funcionalidades del sprint trabajan correctamente.
+
+### Plan de pruebas y resultados
+
+| # | Prueba | Resultado esperado | Estado |
+|---|---|---|---|
+| 1 | Abrir `/api/v1/employees` en el backend desplegado. | Responde una lista en formato JSON. | Verificado |
+| 2 | Crear un conductor con correo desde el panel de administración. | Aparece en la lista con su código `EMP-###`. | Verificado |
+| 3 | Revisar la bandeja del correo ingresado. | Llega el correo de bienvenida. | Verificado |
+| 4 | Crear un conductor con correo inválido. | El formulario rechaza el dato. | Pendiente de verificar |
+| 5 | Crear un conductor sin correo. | Se registra sin enviar correo y sin generar un error. | Pendiente de verificar |
+| 6 | Eliminar un conductor y registrar otro. | El nuevo conductor reutiliza el código libre. | Pendiente de verificar |
+| 7 | Iniciar sesión como conductor con el código recibido. | El acceso se realiza correctamente. | Pendiente de verificar |
+| 8 | Iniciar un turno y enviar una alerta de pánico. | La alerta aparece en el panel de administración. | Pendiente de verificar |
+| 9 | Registrar una alerta de pánico sin turno activo. | El backend rechaza la operación. | Pendiente de verificar |
+| 10 | Verificar los datos en la base de datos. | Los registros coinciden con lo mostrado en la aplicación web. | Pendiente de verificar |
 
 
 
