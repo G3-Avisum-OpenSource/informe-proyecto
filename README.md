@@ -156,6 +156,8 @@ Durante el desarrollo del Sprint 3 se implemento una nueva version de la Landing
 ---
 # Contenido
 
+<div align="left">
+
 - [Carátula](#universidad-peruana-de-ciencias-aplicadas)
 - [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
 - [Project Report Collaboration Insights](#project-report-collaboration-insights)
@@ -273,6 +275,9 @@ Durante el desarrollo del Sprint 3 se implemento una nueva version de la Landing
 - [Bibliografía](UrbanGuard/Resources/7_Bibliography.md)
 - [Anexos](UrbanGuard/Resources/anexos.md)
 
+</div>
+
+---
 ---
 
 ## Student Outcome
