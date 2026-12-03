@@ -1580,7 +1580,7 @@ Durante el Sprint 3, el equipo trabajó en el repositorio del backend con GitHub
 | Proyecto | Avisum: sistema de seguridad para conductores de transporte público |
 | Curso | Open Source |
 | Equipo | Carlos Blancas, Rodrigo Miraval, Edson Llamozas, Joaquín Reyes y Waldo Portal |
-| Periodo | [FECHA DE INICIO] al [FECHA DE FIN] |
+| Periodo | 23/11/26 al 2/12/26 |
 | Objetivo del sprint | Conectar el frontend Angular con el backend Spring Boot real, desplegar el sistema completo en la nube y notificar por correo a cada conductor registrado. |
 
 ### Objetivo y planificación
