@@ -1766,7 +1766,31 @@ En esta sección se muestran las pruebas realizadas para comprobar que las funci
 <img src="imgs/S49.png">
 ---
 
+## 5.2.4.6. Services Documentation Evidence for Sprint Review
 
+La documentación de los servicios del backend se encuentra disponible mediante Swagger. Esta herramienta permite consultar los endpoints, sus operaciones, parámetros y respuestas.
+
+### Endpoints principales
+
+| Recurso | Operaciones disponibles |
+|---|---|
+| `/api/v1/employees` | Listar, crear, consultar por ID, actualizar, eliminar y validar por código (`/code/{code}`). |
+| `/api/v1/shifts` | Iniciar turno, finalizar turno (`/{id}/end`), consultar turnos por conductor y consultar turno activo por unidad. |
+| `/api/v1/alerts` | Registrar alerta, listar alertas y resolverlas (`/{id}/resolve`). |
+| `/api/v1/bus-units` | Listar, crear, consultar, actualizar, actualizar ubicación (`/{id}/location`) y eliminar unidades. |
+
+El detalle de las rutas, parámetros y respuestas se encuentra en la documentación interactiva de Swagger.
+
+**Enlace de documentación:**
+
+- Swagger: https://avisum-api.onrender.com/swagger-ui.html
+
+**Evidencia visual:**
+
+- [INSERTAR CAPTURA DE SWAGGER CON LOS ENDPOINTS DOCUMENTADOS]
+- [INSERTAR CAPTURA DE UN ENDPOINT EJECUTADO Y SU RESPUESTA]
+
+---
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
 Durante el Sprint 4 se desplegaron los componentes principales de Avisum para permitir que el sistema funcionara en un entorno de producción.
