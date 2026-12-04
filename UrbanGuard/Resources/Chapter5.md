@@ -1898,7 +1898,7 @@ El trabajo se repartió entre las áreas de frontend (Carlos Blancas, Rodrigo Mi
 | Guardar las claves mediante variables de entorno. | Evitar exponer información sensible en el repositorio. |
 | Permitir que el correo sea opcional. | El conductor puede registrarse aunque no se ingrese un correo o no exista una clave de Brevo configurada. |
 
-
+<img src="UrbanGuard/Resources/imgs/tb2-evidence-commit.png">
 
 ##### Reflexiones del equipo
 
