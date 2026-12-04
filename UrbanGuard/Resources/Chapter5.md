@@ -1933,8 +1933,8 @@ El trabajo se repartió entre las áreas de frontend (Carlos Blancas, Rodrigo Mi
 
 ```powershell
 # Windows PowerShell, en la carpeta del backend
-$env:DB_PASSWORD="tu_clave_mysql"
-$env:BREVO_API_KEY="tu_clave_brevo"     # opcional
+$env:DB_PASSWORD="clave_secreto"
+$env:BREVO_API_KEY="clave_secreto"     # opcional
 $env:APP_URL="http://localhost:4200"
 .\mvnw.cmd spring-boot:run
 ```
