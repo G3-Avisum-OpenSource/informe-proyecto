@@ -136,9 +136,10 @@ Durante el desarrollo del Sprint 3 se implementó una nueva versión de la Landi
 
 # Repositorio del Frontend
 
-**URL:** https://github.com/G3-Avisum-OpenSource/Avisum-Frontend-main
-**DEPLOY CONDUCTOR :** https://avisum-front.vercel.app/conductor/login
-**DEPLOY ADMINISTRADOR :** https://avisum-front.vercel.app/admin/login
+-**URL:** https://github.com/G3-Avisum-OpenSource/Avisum-Frontend-main
+-**DEPLOY CONDUCTOR :** https://avisum-front.vercel.app/conductor/login
+-**DEPLOY ADMINISTRADOR :** https://avisum-front.vercel.app/admin/login
+
 ### Contribuciones por integrante
 
 | Integrante | GitHub Username | Área de contribución |
