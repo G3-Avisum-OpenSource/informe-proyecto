@@ -160,8 +160,11 @@ Durante el desarrollo del Sprint 3 se implementó una nueva versión de la Landi
 
 # Repositorio del Backend
 
-**URL:** https://github.com/G3-Avisum-OpenSource/avisum-backend
-**DEPLOY BACKEND:** https://avisum-api.onrender.com/swagger-ui.html 
+* C**URL:** https://github.com/G3-Avisum-OpenSource/avisum-backend
+
+* **DEPLOY BACKEND:** https://avisum-api.onrender.com/swagger-ui.html
+
+  
 ### Contribuciones por integrante
 
 | Integrante | GitHub Username | Área de contribución |
