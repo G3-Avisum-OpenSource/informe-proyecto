@@ -1,68 +1,12 @@
 # Conclusiones
 
-## Conclusiones generales
+Avisum nació para responder a la inseguridad que enfrentan los conductores de transporte público, y como equipo logramos convertir esa idea en una solución completa: un Landing Page informativo, una aplicación web con áreas separadas para conductor y administrador, un API RESTful documentada y una base de datos en la nube, todo desplegado en internet. Las entrevistas, el análisis de competidores, los User Personas, el Impact Mapping y las 79 User Stories nos ayudaron a priorizar lo más importante para nuestros segmentos objetivo, que son la verificación de identidad, la alerta de pánico y el monitoreo de flota, y el diseño de wireframes, mock-ups y EventStorming, junto con una arquitectura por contextos (identidad, emergencias y flota), nos permitió trabajar con un lenguaje común y repartir el trabajo entre los cuatro.
 
-1. **Avisum cumple el propósito con el que nació.** El proyecto partió de una problemática real, la inseguridad que enfrentan los conductores de transporte público, y terminó en una solución completa: un Landing Page informativo, una aplicación web con áreas separadas para conductor y administrador, un API RESTful documentada y una base de datos en la nube, todo desplegado en internet.
+Fuimos avanzando por sprints: en el Sprint 1 publicamos el Landing Page en Vercel; en el Sprint 2 construimos la aplicación web con una API simulada; en el Sprint 3 desarrollamos el backend con su API documentada en Swagger UI y lo desplegamos en Render y TiDB Cloud; y en el Sprint 4 conectamos el frontend con el backend real, agregamos el correo de bienvenida a los conductores y dejamos todo el sistema en producción. Con esto, la aplicación ya no depende de datos de prueba, el servidor asigna el menor código EMP-### libre y el conductor recibe por correo su código, su unidad y el enlace de la aplicación. Los problemas que encontramos en el camino, como la codificación de caracteres, el bloqueo de SMTP en el plan gratuito y los identificadores de TiDB Cloud, los resolvimos y los dejamos documentados.
 
-2. **La investigación inicial fue la base de las decisiones del producto.** Las entrevistas, el análisis de competidores, los User Personas, el Impact Mapping y las User Stories (79 historias en 7 epics) permitieron priorizar las funcionalidades que más aportan a los segmentos objetivo: verificación de identidad, alerta de pánico y monitoreo de flota.
-
-3. **El diseño centrado en el usuario y en el dominio ordenó el desarrollo.** Los wireframes, mock-ups, el EventStorming y la arquitectura por contextos (identidad, emergencias y flota) hicieron que frontend y backend se construyeran con un lenguaje común y que el trabajo se pudiera dividir entre los integrantes.
-
-4. **El desarrollo incremental por sprints permitió entregar valor en cada etapa.**
-
-| Sprint | Resultado principal |
-|---|---|
-| Sprint 1 | Landing Page publicado en Vercel |
-| Sprint 2 | Aplicación web con áreas de conductor y administrador, con una API simulada (json-server) |
-| Sprint 3 | Backend con API RESTful (conductores, unidades, alertas y ubicación), documentado en Swagger UI y desplegado en Render y TiDB Cloud |
-| Sprint 4 | Integración del frontend con el backend real, correo de bienvenida a los conductores y despliegue final del sistema completo |
-
-5. **La integración final reemplazó los datos simulados por una API real.** El frontend consume el API desplegado y la información se guarda en TiDB Cloud, por lo que el sistema ya no depende de datos locales de prueba.
-
-6. **La automatización del alta de conductores mejoró la operación.** El servidor asigna el menor código EMP-### libre, reutiliza los códigos de conductores eliminados y envía al conductor un correo con su código, su unidad y el enlace de la aplicación.
-
-7. **Los incidentes se convirtieron en conocimiento documentado.** Los problemas de codificación de caracteres, del bloqueo de SMTP en el plan gratuito y de los identificadores de TiDB Cloud se resolvieron y quedaron registrados, y sirven de guía para proyectos futuros.
-
-## Conclusiones sobre el trabajo en equipo
-
-8. El equipo trabajó con **liderazgo compartido**: en cada sprint cada integrante lideró un área distinta (landing, aplicación web, servicios del backend, despliegue y documentación), sin depender de una sola persona.
-
-9. El uso de **GitHub (ramas y commits), Trello y revisiones de evidencias** permitió coordinar el trabajo y mantener trazabilidad de los aportes de cada integrante.
-
-## Aprendizajes
-
-10. Separar la configuración por entornos (desarrollo y producción) y mantener las claves fuera del repositorio mediante variables de entorno evita errores de despliegue y protege la información sensible.
-
-11. Documentar el API con Swagger UI facilita que frontend y backend se integren sin ambigüedades.
-
-12. Probar pronto en el entorno real revela problemas que el entorno local no muestra, como los bloqueos de red del servidor, las diferencias entre bases de datos y los tiempos de arranque del servicio gratuito.
+También nos llevamos aprendizajes de este proceso. Compartimos el liderazgo: en cada sprint cada integrante lideró un área distinta, y GitHub, Trello y las revisiones de evidencias nos ayudaron a coordinarnos. Aprendimos que separar la configuración por entornos y guardar las claves en variables de entorno evita errores de despliegue, que documentar el API con Swagger UI facilita la integración entre frontend y backend, y que probar pronto en el entorno real muestra problemas que no aparecen en local, como los bloqueos de red, las diferencias entre bases de datos y el tiempo de arranque del servicio gratuito.
 
 # Recomendaciones
 
-## Mejoras técnicas prioritarias
+Como equipo, creemos que el siguiente paso para Avisum es reforzar la seguridad: queremos mover el control de acceso y de roles al servidor con tokens (por ejemplo, JWT), de modo que el acceso del administrador no dependa del frontend. También nos gustaría que las alertas lleguen a la central en tiempo real desde cualquier dispositivo, guardando su historial en el API y usando WebSockets o consultas periódicas, y que los destinatarios de alertas y las métricas se manejen desde el backend en lugar del navegador. Además, queremos completar las reglas de alertas que quedaron pendientes, como la detección de unidad sin señal, el desvío de ruta, el reintento de envío y el escalamiento. Para la operación, planeamos mantener el servicio siempre activo, ya que el plan gratuito de Render lo suspende tras un tiempo sin uso, renovar nuestras claves de desarrollo antes de la entrega final y sumar pruebas automatizadas. Por último, nos gustaría probar Avisum con conductores y empresas de transporte reales para mejorarlo con su opinión, y a futuro agregar la verificación facial, una aplicación móvil para el conductor y la conexión con canales reales de respuesta, como la policía o la central de la empresa.
 
-1. **Mover la autenticación y los roles al servidor.** Hoy el acceso del administrador y la separación de roles se controlan en el frontend. Se recomienda usar autenticación con tokens (por ejemplo, JWT) y validar el rol en el backend (US22, US50, US72 y US73).
-
-2. **Dar seguimiento en tiempo real a las alertas entre dispositivos.** Se recomienda cargar el historial de alertas desde el API al iniciar la aplicación y usar WebSockets o consultas periódicas, para que el administrador reciba una alerta enviada desde otro equipo.
-
-3. **Guardar los destinatarios de las alertas en el backend.** Hoy se guardan en el navegador, por lo que no se comparten entre dispositivos (US23, US33, US56 y US57).
-
-4. **Calcular las métricas en el backend.** Se recomienda crear el endpoint de métricas para que los indicadores sean consistentes y reutilizables (US35, US44, US49, US62 y US63).
-
-5. **Completar las reglas de alertas pendientes:** detección de unidad sin señal, desvío de ruta, reintento de envío y escalamiento de alertas no atendidas (US17, US24, US36 y US41).
-
-## Operación y calidad
-
-6. **Mejorar la disponibilidad.** El plan gratuito de Render suspende el servicio tras un periodo sin uso. Se recomienda un plan que lo mantenga activo o un monitor de disponibilidad.
-
-7. **Rotar las claves de desarrollo antes de la entrega final** y mantener todos los secretos en variables de entorno.
-
-8. **Agregar pruebas automatizadas** del backend y del frontend, con integración continua.
-
-9. **Validar el producto con usuarios reales** (conductores y empresas de transporte) y ajustar la interfaz con su retroalimentación.
-
-## Trabajo futuro
-
-10. Implementar la verificación facial mencionada en el Landing Page, que aún no está desarrollada.
-11. Desarrollar una aplicación móvil para el conductor.
-12. Integrar el envío de alertas a canales reales de respuesta (por ejemplo, policía o central de la empresa).
